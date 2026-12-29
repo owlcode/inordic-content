@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "215419685294727_1906716047732387",
+  "slug": "zyczenia-swiateczne-inordic-2027",
+  "publishedAt": "2026-12-24T13:38:57.000Z",
+  "updatedAt": "2026-12-29T22:48:17.719Z",
+  "sourceUrl": "https://www.facebook.com/1885886319815360/posts/1906716047732387",
+  "group": "inne",
+  "relatedRealizacja": null,
+  "tags": {
+    "models": [],
+    "years": [
+      2027
+    ]
+  },
+  "locales": {
+    "pl": {
+      "title": "Życzenia świąteczne od zespołu iNordic",
+      "seoTitle": "Życzenia świąteczne od iNordic",
+      "description": "Zespół iNordic dziękuje klientom za zaufanie, składa świąteczne życzenia i zapowiada niespodzianki oraz ambitne plany na 2027 rok.",
+      "lead": "Zespół iNordic dziękuje klientom za zaufanie i każdą wizytę w warsztacie. Składa życzenia zdrowych Świąt Bożego Narodzenia i bezpiecznych kilometrów w nowym roku. Na 2027 rok zapowiada niespodzianki i ambitne plany, które już realizuje.",
+      "body": "Drodzy Przyjaciele iNordic🇸🇪!\n\nDziękujemy Wam za ogromne zaufanie, każdą wizytę- za to, że jesteście częścią iNordic. To dzięki Wam możemy się rozwijać i udowadniać, że niemożliwe nie istnieje ❤️\n\nŻyczymy Wam zdrowych, spokojnych Świąt Bożego Narodzenia, spędzonych w gronie najbliższych, samych sukcesów i bezpiecznych kilometrów w nadchodzącym roku 🛣️\n\nNa 2027 rok przygotowaliśmy dla Was niesamowite niespodzianki. Możemy zdradzić tylko jedno- jeszcze nigdy nie mieliśmy tak ambitnych planów, a co najważniejsze, już je realizujemy… ❤️\n\nWesołych Świąt i szczęśliwego Nowego Roku!✨🎄\n\nZespół iNordic 🇸🇪"
+    },
+    "en": {
+      "title": "Christmas wishes from the iNordic team",
+      "seoTitle": "Christmas wishes from iNordic",
+      "description": "The iNordic team thanks its customers for their trust, sends Christmas wishes and announces surprises and ambitious plans for 2027.",
+      "lead": "The iNordic team thanks its customers for their trust and every visit to the workshop. It wishes you a healthy Christmas and safe miles in the new year. For 2027, it is announcing surprises and ambitious plans that it is already carrying out.",
+      "body": "Dear Friends of iNordic🇸🇪!\n\nThank you for your tremendous trust and every visit - for being a part of iNordic. It is thanks to you that we can grow and prove that the impossible does not exist ❤️\n\nWe wish you a healthy, peaceful Christmas spent among your loved ones, nothing but success and safe miles in the coming year 🛣️\n\nFor 2027, we have prepared incredible surprises for you. We can reveal only one thing - we have never had such ambitious plans, and most importantly, we are already carrying them out… ❤️\n\nMerry Christmas and a Happy New Year!✨🎄\n\nThe iNordic Team 🇸🇪"
+    },
+    "uk": {
+      "title": "Святкові вітання від команди iNordic",
+      "seoTitle": "Святкові вітання від iNordic",
+      "description": "Команда iNordic дякує клієнтам за довіру, вітає зі святами та анонсує сюрпризи й амбітні плани на 2027 рік.",
+      "lead": "Команда iNordic дякує клієнтам за довіру та кожен візит до майстерні. Вона вітає зі здоровими Різдвяними святами та бажає безпечних кілометрів у новому році. На 2027 рік команда анонсує сюрпризи й амбітні плани, які вже втілює.",
+      "body": "Дорогі друзі iNordic🇸🇪!\n\nДякуємо Вам за величезну довіру, за кожен візит — за те, що Ви є частиною iNordic. Саме завдяки Вам ми можемо розвиватися та доводити, що неможливого не існує ❤️\n\nБажаємо Вам здорових, спокійних Різдвяних свят, проведених у колі найближчих, самих лише успіхів і безпечних кілометрів у наступному році 🛣️\n\nНа 2027 рік ми підготували для Вас неймовірні сюрпризи. Можемо розкрити лише одне — ще ніколи в нас не було таких амбітних планів, а найважливіше, що ми вже їх втілюємо… ❤️\n\nВеселих свят і щасливого Нового року!✨🎄\n\nКоманда iNordic 🇸🇪"
+    }
+  },
+  "media": [
+    {
+      "type": "image",
+      "url": "https://cdn.soowa.uk/cmy9apqdd000101qr5i6ji1al/0fc28f0f4556efc7bc398bda06ff221c.webp",
+      "thumbUrl": "https://cdn.soowa.uk/cmy9apqdd000101qr5i6ji1al/814d40dcac0a375e0854e4787698e489.webp",
+      "width": 960,
+      "height": 720,
+      "alt": {
+        "pl": "Grafika ze świątecznymi życzeniami od zespołu iNordic",
+        "en": "Graphic with Christmas wishes from the iNordic team",
+        "uk": "Графіка зі святковими вітаннями від команди iNordic"
+      }
+    }
+  ],
+  "ogImage": {
+    "url": "https://cdn.soowa.uk/cmy9apqdd000101qr5i6ji1al/153462f3314de78426105b8852a195ad.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "generation": {
+    "model": "claude-sonnet-5-5",
+    "runId": "cmy9aq0d3000201qrqt1ou363",
+    "generatedAt": "2026-12-29T22:48:17.719Z"
+  }
+}
